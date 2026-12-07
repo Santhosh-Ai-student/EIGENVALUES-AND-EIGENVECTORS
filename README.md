@@ -13,8 +13,8 @@ To write a python program to find the Eigenvalues and Eigen Vectors
 ## Program:
 ```
 #Program to find the eigen values and eigen vectors.
-#Developed by: MOHAMED ASARUDEEN A
-#RegisterNumber: 25005844
+#Developed by: Santhosh S
+#RegisterNumber: 25007511
 import numpy as np
 a = np.array([[-2,2,-3],[2,1,-6],[-1,-2,0]])
 b,c=np.linalg.eig(a)
