@@ -14,14 +14,14 @@ To write a python program to find the Eigenvalues and Eigen Vectors
 ```
 #Program to find the eigen values and eigen vectors.
 #Developed by: Santhosh S
-#RegisterNumber: 25007511
+#RegisterNumber:212225230250
 import numpy as np
 a = np.array([[-2,2,-3],[2,1,-6],[-1,-2,0]])
 b,c=np.linalg.eig(a)
 print(f"Eigen values are {b} and Eigen Vectors are {c}")
 ```
 ## Output:
-<img width="670" height="398" alt="image" src="https://github.com/user-attachments/assets/a4dd5b80-9faa-45ca-b764-57c8d61c7c0d" />
+<img width="1272" height="746" alt="image" src="https://github.com/user-attachments/assets/7a52fc3b-b657-41cb-876e-ecacd0c18953" />
 
 ## Result:
 Thus the Eigenvalue and Eigenvector is successfully solved using python program
